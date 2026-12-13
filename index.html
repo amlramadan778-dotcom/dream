@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أحلامك للعلاج الطبيعي – الدقي | Ahlamak Physical Therapy</title>
+<meta name="claude:search" content="Bilingual Arabic and English website for Ahlamak Physical Therapy and Rehabilitation Center in Dokki, Giza. Visitors browse services, the team and a gallery, and prepare a WhatsApp appointment request. Navy and turquoise clinic design.">
+<meta name="description" content="مركز أحلامك للعلاج الطبيعي والتأهيل بالدقي: خطط علاج فردية. اطلب موعدك الآن.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf9f5;--soft:#eef1f3;--card:#fff;--ink:#0d2240;--mute:#55667d;--navy:#0d2240;--tq:#2bb3ad;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#08111f;--soft:#0d1a2d;--card:#11223a;--ink:#eef4fb;--mute:#a7b7cc}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#08111f;--soft:#0d1a2d;--card:#11223a;--ink:#eef4fb;--mute:#a7b7cc}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 Cairo,Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--card);box-shadow:0 2px 16px #0001}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:12}
+.w{max-width:1100px;margin:auto;padding-inline:20px}
+.bar{display:flex;align-items:center;gap:12px;min-height:66px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;margin-inline-end:auto}
+nav{display:flex;gap:16px}nav a[aria-current]{color:var(--tq);font-weight:800}
+button,.btn{font:600 .95rem Cairo,Tahoma,sans-serif;border:1px solid var(--tq);border-radius:99px;padding:9px 20px;background:none;color:inherit;cursor:pointer;display:inline-block;transition:.25s}
+.p{background:var(--tq);color:#06203a}.btn:hover,button:hover{transform:translateY(-2px)}
+#menu{display:none}
+@media(max-width:820px){#menu{display:block}nav{display:none;width:100%;flex-direction:column;padding-bottom:14px}nav.open{display:flex}}
+.hero{background:linear-gradient(135deg,#0d2240,#14466a);color:#fff;padding:64px 0}
+h1{font-size:clamp(1.9rem,5vw,3.2rem);line-height:1.35;font-weight:800}h2{font-size:1.7rem;margin-bottom:18px}h3{font-size:1.1rem}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.two{align-items:center;gap:36px}
+section{padding:54px 0}section:nth-of-type(even):not(.hero){background:var(--soft)}
+.card{background:var(--card);color:var(--ink);border-radius:20px;padding:22px;box-shadow:0 8px 28px #0d224012;transition:.3s}
+.card:hover{transform:translateY(-5px)}.card p,.m{color:var(--mute)}
+.ph{display:grid;place-items:center;text-align:center;min-height:150px;border-radius:16px;background:linear-gradient(140deg,#2bb3ad44,#0d224033);font-size:2.6rem;margin-bottom:14px}
+.ph small{font-size:.75rem;display:block}
+.act{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+input,select{width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid #8895a877;background:var(--bg);color:var(--ink);margin-bottom:12px}
+footer{background:#0d2240;color:#dbe6f3;padding:36px 0 90px}
+#wa{position:fixed;bottom:0;inset-inline-end:16px;margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#052e16;border:0;z-index:13}
+#msg{margin-top:12px;font-weight:600}
+</style>
+</head>
+<body>
+<header><div class="w bar"><a class="logo" href="#home"></a><button id="lang"></button><button id="menu" aria-label="Menu">☰</button><nav></nav></div></header>
+<main></main>
+<footer><div class="w g"></div></footer>
+<a id="wa" class="btn" target="_blank" rel="noopener">WhatsApp 💬</a>
+<script>
+/* عدّل بيانات المركز هنا — EDIT CENTER DETAILS HERE */
+const C={phone:'',whatsapp:'' /* 2010XXXXXXXX */,address:['الدقي، الجيزة، مصر (أضف العنوان بالتفصيل)','Dokki, Giza, Egypt (add street address)'],hours:['مواعيد العمل: تُضاف لاحقًا','Working hours: to be added']};
+let L=0;try{L=+localStorage.lang||0}catch(e){}
+const t=(a,e)=>L?e:a;
+const pages=[['home','الرئيسية','Home'],['about','من نحن','About'],['services','خدماتنا','Services'],['team','فريقنا','Team'],['why','لماذا نحن','Why Us'],['gallery','المعرض','Gallery'],['contact','الحجز والتواصل','Contact']];
+const S=[
+['🦴','تأهيل العظام','Orthopedic Rehabilitation','برامج للمفاصل والعضلات والكسور لاستعادة الحركة والقوة.','Programs for joints, muscles and fractures to restore movement and strength.'],
+['🏃','إصابات الملاعب','Sports Injuries','تأهيل متدرّج يساعدك على العودة لنشاطك بأمان.','Gradual rehab to help you return to activity safely.'],
+['🩹','التأهيل بعد العمليات','Post-Operative Rehab','متابعة على مراحل وفق توصيات طبيبك الجرّاح.','Staged recovery that follows your surgeon’s guidance.'],
+['🧍','آلام الظهر والعمود الفقري','Spine & Back Pain','تقييم للحركة وتمارين لتخفيف الألم ودعم الظهر.','Movement assessment and exercises to ease pain and support the back.'],
+['💆','آلام الرقبة','Neck Pain','علاج وتمارين تناسب طبيعة عملك ويومك.','Treatment and exercises suited to your work and daily life.'],
+['🧠','التأهيل العصبي','Neurological Rehab','تدريب على التوازن والمشي والوظائف اليومية.','Training for balance, walking and daily function.'],
+['🧒','العلاج الطبيعي للأطفال','Pediatric Therapy','جلسات لطيفة تدعم المهارات الحركية للطفل.','Gentle sessions that support your child’s motor skills.'],
+['👵','تأهيل كبار السن','Geriatric Rehab','تحسين القوة والتوازن لدعم الاستقلالية.','Strength and balance work to support independence.'],
+['📐','تصحيح القوام','Posture Correction','تقييم القوام وخطة تمارين وعادات عملية.','Posture assessment with practical exercises and habits.'],
+['🤲','العلاج اليدوي','Manual Therapy','تقنيات يدوية للمفاصل والأنسجة ضمن خطتك العلاجية.','Hands-on joint and soft-tissue techniques within your plan.']];
+const W=[['خطط علاج فردية','Individualized plans','خطة مبنية على تقييم حالتك وأهدافك.','Built on your assessment and goals.'],['متخصصون محترفون','Qualified specialists','رعاية مهنية وشرح واضح لكل خطوة.','Professional care with every step explained.'],['أساليب تأهيل حديثة','Modern techniques','تمارين علاجية وأساليب يدوية وأجهزة حسب الحاجة.','Therapeutic exercise, manual work and equipment as needed.'],['المريض أولًا','Patient-focused','نستمع إليك ونقرر معًا.','We listen and decide together.'],['بيئة مريحة','Comfortable setting','مكان هادئ يحترم خصوصيتك.','A calm space that respects your privacy.'],['تقييم مستمر','Progress assessment','نراجع تقدمك ونعدّل الخطة.','We review progress and adjust the plan.']];
+const h=(x,b)=>`<section><div class="w"><h2>${x}</h2>${b}</div></section>`;
+const ph=(i,l)=>`<div class="ph" role="img" aria-label="${l}"><span>${i}<small>${l}</small></span></div>`;
+const book=(s='')=>`<a class="btn p" href="#contact" data-s="${s}">${t('احجز موعدك','Book an Appointment')}</a>`;
+const cards=a=>`<div class="g">${a.join('')}</div>`;
+const svc=n=>cards(S.slice(0,n).map((s,i)=>`<article class="card">${ph(s[0],t('صورة الخدمة','Service photo'))}<h3>${s[1+L]}</h3><p>${s[3+L]}</p><div class="act">${book(i)}</div></article>`));
+const why=()=>cards(W.map(w=>`<div class="card"><h3>✓ ${w[L]}</h3><p>${w[2+L]}</p></div>`));
+const gal=()=>cards([['🛏️','غرف العلاج','Treatment rooms'],['🏋️','أجهزة التأهيل','Rehab equipment'],['🤸','منطقة التمارين','Exercise area'],['🏥','داخل المركز','Center interior']].map(g=>`<div class="card">${ph(g[0],t('أضف صورة حقيقية','Add a real photo'))}<h3>${g[1+L]}</h3></div>`));
+const info=()=>`📍 ${C.address[L]}<br>🕘 ${C.hours[L]}<br>📞 ${C.phone?`<a dir="ltr" href="tel:${C.phone}">${C.phone}</a>`:t('رقم الهاتف: يُضاف لاحقًا','Phone: to be added')}`;
+const map=`https://www.google.com/maps/search/?api=1&query=Dokki+Giza`;
+const hero=(x,p)=>`<section class="hero"><div class="w"><h1>${x}</h1><p>${p}</p></div></section>`;
+const cta=()=>`<section class="hero"><div class="w"><h2>${t('جاهز تتحرك براحة أكبر؟','Ready to move more comfortably?')}</h2>${book()}</div></section>`;
+const about=()=>cards([[t('رؤيتنا','Our vision'),t('أن يستعيد كل مريض حركته وثقته في حياته اليومية.','Every patient regaining movement and confidence in daily life.')],[t('رسالتنا','Our mission'),t('رعاية تأهيلية مهنية بخطط شخصية وتواصل صادق.','Professional rehabilitation with personal plans and honest communication.')],[t('فلسفتنا العلاجية','Our philosophy'),t('نقيّم أولًا، ثم نعالج السبب قدر الإمكان، ونعلّمك كيف تحافظ على تقدمك.','Assess first, address the cause where possible, and teach you to keep your progress.')]].map(a=>`<div class="card"><h3>${a[0]}</h3><p>${a[1]}</p></div>`));
+const V={
+home:()=>`<section class="hero"><div class="w g two"><div><h1>${t('خطوتك الأولى نحو حياة أفضل وحركة بدون ألم تبدأ من هنا.','Your Journey to Better Movement Starts Here.')}</h1><p>${t('مركز أحلامك للعلاج الطبيعي والتأهيل بالدقي: تقييم دقيق وخطة تناسبك أنت.','Ahlamak Physical Therapy Center in Dokki: careful assessment and a plan made for you.')}</p><div class="act">${book()}<a class="btn" href="#contact">${t('تواصل معنا','Contact Us')}</a></div></div>${ph('🚶',t('صورة رئيسية: أخصائي مع مريض','Hero photo: therapist with patient'))}</div></section>`
++h(t('خدماتنا','Our services'),svc(3)+`<div class="act"><a class="btn" href="#services">${t('كل الخدمات','All services')}</a></div>`)
++h(t('لماذا أحلامك؟','Why Ahlamak?'),why())
++h(t('رحلتك معنا','Your care journey'),cards([t('١. نستمع ونقيّم','1. We listen and assess'),t('٢. نضع الخطة معًا','2. We plan together'),t('٣. نتابع ونعدّل','3. We follow up and adjust')].map(x=>`<div class="card"><h3>${x}</h3></div>`)))
++h(t('مرافقنا وأجهزتنا','Facilities & equipment'),gal())
++h(t('آراء المرضى','Patient testimonials'),`<p class="m">${t('مساحة مخصصة لآراء حقيقية تُنشر بموافقة أصحابها.','Reserved for genuine reviews, published with patients’ consent.')}</p>`)
++h(t('موقعنا','Find us'),`<p>${info()}</p><div class="act"><a class="btn" target="_blank" rel="noopener" href="${map}">${t('افتح خرائط جوجل','Open Google Maps')}</a></div>`)+cta(),
+about:()=>hero(t('من نحن','About us'),t('مركز للعلاج الطبيعي والتأهيل في الدقي، نضع راحة المريض وتعافيه في قلب كل خطة.','A physical therapy and rehabilitation center in Dokki, with your comfort and recovery at the heart of every plan.'))+h(t('التزامنا','Our commitment'),about())+cta(),
+services:()=>hero(t('خدماتنا','Our services'),t('اختر الخدمة المناسبة أو اطلب تقييمًا.','Choose a service or request an assessment.'))+h('',svc(10)),
+team:()=>hero(t('فريقنا','Our team'),t('بيانات مؤقتة تُستبدل ببيانات الفريق الحقيقية.','Placeholders until real team details are added.'))+h('',cards([1,2,3].map(()=>`<div class="card">${ph('👤',t('صورة الأخصائي','Therapist photo'))}<h3>${t('[اسم الأخصائي]','[Therapist name]')}</h3><p>${t('المؤهل: [ ]<br>التخصص: [ ]<br>سنوات الخبرة: [ ]','Qualification: [ ]<br>Specialty: [ ]<br>Experience: [ ] years')}</p></div>`)))+cta(),
+why:()=>hero(t('لماذا نحن','Why choose us'),t('رعاية تتمحور حولك.','Care built around you.'))+h('',why())+cta(),
+gallery:()=>hero(t('المعرض','Gallery'),t('جولة داخل المركز.','A look inside the center.'))+h('',gal())+cta(),
+contact:()=>hero(t('اطلب موعدك','Request an appointment'),t('إرسال الطلب لا يعني تأكيد الحجز؛ سيؤكد المركز الموعد معك.','Sending a request does not confirm a booking; the center will confirm with you.'))+h('',`<div class="g"><form class="card" novalidate><label for="n">${t('الاسم','Name')}</label><input id="n" autocomplete="name"><label for="f">${t('رقم الموبايل','Phone number')}</label><input id="f" type="tel" inputmode="tel" dir="ltr" placeholder="01XXXXXXXXX"><label for="d">${t('التاريخ المفضل','Preferred date')}</label><input id="d" type="date"><label for="s">${t('الخدمة','Service')}</label><select id="s">${S.map((s,i)=>`<option value="${i}">${s[1+L]}</option>`).join('')}</select><button class="p">${t('جهّز طلب الحجز','Prepare request')}</button><div id="msg" role="status"></div></form><div class="card"><p>${info()}</p>${ph('🗺️',t('خريطة المركز','Center map'))}<a class="btn" target="_blank" rel="noopener" href="${map}">Google Maps</a></div></div>`)};
+const $=q=>document.querySelector(q);let pick=0;
+const wl=m=>`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(m)}`;
+function render(){
+const p=V[location.hash.slice(1)]?location.hash.slice(1):'home';
+document.documentElement.lang=t('ar','en');document.documentElement.dir=t('rtl','ltr');
+$('.logo').textContent=t('✦ أحلامك للعلاج الطبيعي','✦ Ahlamak Physio');$('#lang').textContent=t('English','العربية');
+const links=pages.map(x=>`<a href="#${x[0]}"${x[0]==p?' aria-current="page"':''}>${x[1+L]}</a>`);
+$('nav').innerHTML=links.join('');$('nav').className='';
+$('main').innerHTML=V[p]();
+$('footer div').innerHTML=`<div><h3>${t('أحلامك للعلاج الطبيعي','Ahlamak Physical Therapy Center')}</h3><p>${t('علاج طبيعي وتأهيل بالدقي.','Physical therapy and rehabilitation in Dokki.')}</p></div><div>${links.join('<br>')}</div><div>${info()}</div>`;
+$('#wa').href=C.whatsapp?wl(t('مرحبًا، أريد الاستفسار عن موعد.','Hello, I would like to ask about an appointment.')):'#contact';
+$('#wa').target=C.whatsapp?'_blank':'';
+const f=$('form');if(!f)return;
+$('#s').value=pick;const n=new Date();$('#d').min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+f.onsubmit=e=>{e.preventDefault();const m=$('#msg'),name=$('#n').value.trim(),tel=$('#f').value.replace(/[\s-]/g,'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)),d=$('#d').value;
+const err=name.length<2?t('اكتب اسمك.','Enter your name.'):!/^(\+?20|0)1[0125]\d{8}$/.test(tel)?t('اكتب رقم موبايل مصري صحيح.','Enter a valid Egyptian mobile number.'):!d||d<$('#d').min?t('اختر تاريخًا من اليوم فصاعدًا.','Choose today or a later date.'):!C.whatsapp?t('بياناتك صحيحة، لكن رقم واتساب المركز لم يُضف بعد، فلم يُرسل الطلب.','Your details are valid, but the center’s WhatsApp number is not set yet, so nothing was sent.'):'';
+if(err){m.textContent='⚠️ '+err;return}
+m.innerHTML=`<p>${t('الطلب جاهز. لم يُرسل بعد ولم يتأكد الحجز.','Ready. Not sent or confirmed yet.')}</p><a class="btn p" target="_blank" rel="noopener" href="${wl(`${t('طلب موعد','Appointment request')}\n${name}\n${tel}\n${d}\n${S[$('#s').value][1+L]}`)}">${t('أرسله على واتساب','Send on WhatsApp')}</a>`};
+}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-s]');if(a)pick=a.dataset.s||0});
+$('#lang').onclick=()=>{L=1-L;try{localStorage.lang=L}catch(e){}render()};
+$('#menu').onclick=()=>$('nav').classList.toggle('open');
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});render();
+</script>
+</body>
+</html>
