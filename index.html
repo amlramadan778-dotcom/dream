@@ -39,6 +39,7 @@ input,select{width:100%;font:inherit;padding:10px;border-radius:10px;border:1px 
 footer{background:#0d2240;color:#dbe6f3;padding:36px 0 90px}
 #wa{position:fixed;bottom:0;inset-inline-end:16px;margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#052e16;border:0;z-index:13}
 #msg{margin-top:12px;font-weight:600}
+.hero-img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 12px 32px #0004}
 </style>
 </head>
 <body>
@@ -48,7 +49,7 @@ footer{background:#0d2240;color:#dbe6f3;padding:36px 0 90px}
 <a id="wa" class="btn" target="_blank" rel="noopener">WhatsApp 💬</a>
 <script>
 /* عدّل بيانات المركز هنا — EDIT CENTER DETAILS HERE */
-const C={phone:'',whatsapp:'' /* 2010XXXXXXXX */,address:['الدقي، الجيزة، مصر (أضف العنوان بالتفصيل)','Dokki, Giza, Egypt (add street address)'],hours:['مواعيد العمل: تُضاف لاحقًا','Working hours: to be added']};
+const C={phone:'01551643331',whatsapp:'201551643331',address:['الدقي، الجيزة، مصر (أضف العنوان بالتفصيل)','Dokki, Giza, Egypt (add street address)'],hours:['مواعيد العمل: تُضاف لاحقًا','Working hours: to be added']};
 let L=0;try{L=+localStorage.lang||0}catch(e){}
 const t=(a,e)=>L?e:a;
 const pages=[['home','الرئيسية','Home'],['about','من نحن','About'],['services','خدماتنا','Services'],['team','فريقنا','Team'],['why','لماذا نحن','Why Us'],['gallery','المعرض','Gallery'],['contact','الحجز والتواصل','Contact']];
@@ -77,7 +78,7 @@ const hero=(x,p)=>`<section class="hero"><div class="w"><h1>${x}</h1><p>${p}</p>
 const cta=()=>`<section class="hero"><div class="w"><h2>${t('جاهز تتحرك براحة أكبر؟','Ready to move more comfortably?')}</h2>${book()}</div></section>`;
 const about=()=>cards([[t('رؤيتنا','Our vision'),t('أن يستعيد كل مريض حركته وثقته في حياته اليومية.','Every patient regaining movement and confidence in daily life.')],[t('رسالتنا','Our mission'),t('رعاية تأهيلية مهنية بخطط شخصية وتواصل صادق.','Professional rehabilitation with personal plans and honest communication.')],[t('فلسفتنا العلاجية','Our philosophy'),t('نقيّم أولًا، ثم نعالج السبب قدر الإمكان، ونعلّمك كيف تحافظ على تقدمك.','Assess first, address the cause where possible, and teach you to keep your progress.')]].map(a=>`<div class="card"><h3>${a[0]}</h3><p>${a[1]}</p></div>`));
 const V={
-home:()=>`<section class="hero"><div class="w g two"><div><h1>${t('خطوتك الأولى نحو حياة أفضل وحركة بدون ألم تبدأ من هنا.','Your Journey to Better Movement Starts Here.')}</h1><p>${t('مركز أحلامك للعلاج الطبيعي والتأهيل بالدقي: تقييم دقيق وخطة تناسبك أنت.','Ahlamak Physical Therapy Center in Dokki: careful assessment and a plan made for you.')}</p><div class="act">${book()}<a class="btn" href="#contact">${t('تواصل معنا','Contact Us')}</a></div></div>${ph('🚶',t('صورة رئيسية: أخصائي مع مريض','Hero photo: therapist with patient'))}</div></section>`
+home:()=>`<section class="hero"><div class="w g two"><div><h1>${t('خطوتك الأولى نحو حياة أفضل وحركة بدون ألم تبدأ من هنا.','Your Journey to Better Movement Starts Here.')}</h1><p>${t('مركز أحلامك للعلاج الطبيعي والتأهيل بالدقي: تقييم دقيق وخطة تناسبك أنت.','Ahlamak Physical Therapy Center in Dokki: careful assessment and a plan made for you.')}</p><div class="act">${book()}<a class="btn" href="#contact">${t('تواصل معنا','Contact Us')}</a></div></div><img class="hero-img" src="hero.jpg" width="740" height="493" alt="${t('فريق طبي داخل عيادة','A medical team in a clinic')}"></div></section>`
 +h(t('خدماتنا','Our services'),svc(3)+`<div class="act"><a class="btn" href="#services">${t('كل الخدمات','All services')}</a></div>`)
 +h(t('لماذا أحلامك؟','Why Ahlamak?'),why())
 +h(t('رحلتك معنا','Your care journey'),cards([t('١. نستمع ونقيّم','1. We listen and assess'),t('٢. نضع الخطة معًا','2. We plan together'),t('٣. نتابع ونعدّل','3. We follow up and adjust')].map(x=>`<div class="card"><h3>${x}</h3></div>`)))
